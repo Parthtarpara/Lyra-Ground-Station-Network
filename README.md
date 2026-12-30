@@ -1,7 +1,4 @@
-# Lyra Ground Station & Space Research Campus — Enterprise Network
-
-**Course:** Computer Networks (`3CS201CC24`), Odd Semester 2026–27 — Nirma University  
-**Assignment:** Innovative Assignment, Question 3  
+# Lyra Ground Station & Space Research Campus — Enterprise Network 
 **Topology File:** `LGS_Network.pkt` (Cisco Packet Tracer 8.x)  
 **Address Block:** `23.7.0.0/16` · **Domain:** `lyra.local`
 
